@@ -1,0 +1,72 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #f8fafc;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+/* Container */
+.container {
+  max-width: 900px;
+  margin: auto;
+  padding: 30px 15px;
+}
+
+/* Heading */
+h1 {
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 28px;
+  color: #1e293b;
+}
+
+/* Card list */
+.jokes-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* Card */
+.card {
+  background: #ffffff;
+  padding: 16px 18px;
+  border-radius: 10px;
+  border: 1px solid #e2e8f0;
+  transition: 0.2s ease;
+}
+
+/* Hover (subtle) */
+.card:hover {
+  background: #f1f5f9;
+}
+
+/* Title */
+.card h3 {
+  font-size: 14px;
+  color: #64748b;
+  margin-bottom: 6px;
+  text-transform: capitalize;
+}
+
+/* Joke text */
+.card p {
+  font-size: 16px;
+  color: #0f172a;
+  line-height: 1.5;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  h1 {
+    font-size: 22px;
+  }
+
+  .card {
+    padding: 14px;
+  }
+}
